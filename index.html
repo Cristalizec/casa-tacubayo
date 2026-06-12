@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Tacubayo | Menú Digital</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <h1>CASA TACUBAYO</h1>
+    <span>Cargando menú...</span>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/529632312720" target="_blank">💬</a>
+
+  <header class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <nav class="navbar">
+      <div class="brand">CASA TACUBAYO</div>
+      <a href="#menu">Menú</a>
+      <a href="#favoritos">Favoritos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="hero-content">
+      <p class="tag">RESTAURANTE • BURGERS • HOT DOGS • ALITAS</p>
+      <h1>CASA TACUBAYO</h1>
+      <p class="hero-text">Sabor nocturno, ambiente elegante y comida hecha para antojar.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn primary">Ver menú</a>
+        <a href="https://wa.me/529632312720" target="_blank" class="btn secondary">Ordenar</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="info-strip">
+    <div><strong>Horario</strong><span>4:00 PM - 10:30 PM</span></div>
+    <div><strong>Teléfono</strong><span>963-231-27-20</span></div>
+    <div><strong>Ubicación</strong><span>Barrio el Diamante</span></div>
+  </section>
+
+  <section class="featured" id="favoritos">
+    <div class="section-title">
+      <span>Especiales</span>
+      <h2>Favoritos de la casa</h2>
+    </div>
+
+    <div class="featured-grid">
+      <article class="photo-card big">
+        <img src="img/hamburguesas.jpg" alt="Hamburguesas Casa Tacubayo">
+        <div>
+          <h3>Hamburguesas con papas</h3>
+          <p>Jugosas, doradas y servidas con papas artesanales.</p>
+        </div>
+      </article>
+
+      <article class="photo-card">
+        <img src="img/hotdog.jpg" alt="Hot Dog Casa Tacubayo">
+        <div>
+          <h3>Hot Dog Crush</h3>
+          <p>Una explosión de queso, tocino y salsa.</p>
+        </div>
+      </article>
+
+      <article class="photo-card">
+        <img src="img/alitas.jpg" alt="Alitas Casa Tacubayo">
+        <div>
+          <h3>Alitas BBQ</h3>
+          <p>Con bastones de verdura y aderezo.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="section-title">
+      <span>Menú digital</span>
+      <h2>Nuestro menú</h2>
+      <p>Busca tu platillo o selecciona una categoría.</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar: hamburguesa, alitas, mojito..." />
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-category="all">Todo</button>
+      <button class="tab" data-category="hamburguesas">Hamburguesas</button>
+      <button class="tab" data-category="zincronizadas">Zincronizadas</button>
+      <button class="tab" data-category="tortas">Tortas</button>
+      <button class="tab" data-category="hotdogs">Hot Dogs</button>
+      <button class="tab" data-category="papitas">Papitas</button>
+      <button class="tab" data-category="alitas">Alitas</button>
+      <button class="tab" data-category="bebidas">Bebidas</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <section class="gallery">
+    <img src="img/bebidas.jpg" alt="Bebidas Casa Tacubayo">
+    <img src="img/papitas.jpg" alt="Papitas Casa Tacubayo">
+    <img src="img/hotdog.jpg" alt="Hot Dog Casa Tacubayo">
+  </section>
+
+  <footer id="contacto">
+    <h2>CASA TACUBAYO</h2>
+    <p>📍 Barrio el Diamante, Frontera Comalapa, Chis.</p>
+    <p>📞 963-231-27-20</p>
+    <p>📸 @casatacubayo.fc</p>
+    <a href="https://wa.me/529632312720" target="_blank">Pedir por WhatsApp</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
